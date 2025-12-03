@@ -1,0 +1,14 @@
+.drop-area {
+  min-height: 120px;
+  background: rgba(0,0,0,0.03);
+  border: 2px dashed rgba(0,0,0,0.06);
+  border-radius: .5rem;
+  padding: 0.5rem;
+}
+.drop-area.dragging-over {
+  background: rgba(13,110,253,0.06);
+  border-color: rgba(13,110,253,0.25);
+}
+.toolbox-item {
+  cursor: grab;
+}
